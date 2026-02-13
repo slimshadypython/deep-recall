@@ -1,0 +1,35 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Logs
+*.log
+*.out
+
+# Ollama artifacts
+.ollama/
+tmp/ollama.log
+
+# Persistent DB directory
+/db/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Database files (if using SQLite)
+*.db
+*.sqlite3
